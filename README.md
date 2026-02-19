@@ -1,4 +1,4 @@
-# Zepto-Inventory-Data-Analysis
+# Zepto-Inventory-Data-Analysis | SQL
 End-to-end SQL data analysis project on e-commerce inventory data using MySQL. Includes data cleaning, SKU-level analysis, revenue estimation, discount strategy evaluation, and business-driven insights extraction for retail optimization.
 
 =================================
