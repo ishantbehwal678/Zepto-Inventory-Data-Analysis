@@ -4,7 +4,7 @@ End-to-end SQL data analysis project on e-commerce inventory data using MySQL. I
 
 =================================
 
-Project Overview
+1.Project Overview
 
 -This project analyzes real-world e-commerce inventory data scraped from Zepto’s official website.
 
@@ -12,7 +12,7 @@ Project Overview
 
 -Each row in the dataset represents a unique SKU (Stock Keeping Unit), reflecting real-world inventory complexity where the same product may exist in multiple pack sizes or pricing variations.
 
-Dataset
+2.Dataset
 
 Source: Kaggle (Zepto product listings)
 
@@ -42,11 +42,11 @@ Key attributes include:
 
 -Quantity per Pack
 
-Tools & Technologies
+3.Tools & Technologies
 
 MySQL – Database creation, data cleaning, business query analysis, Aggregations, filtering, grouping, case-based classification
 
-Work Performed
+4.Work Performed
 
 4.1 Data Preparation & Cleaning (PostgreSQL)
 
@@ -94,7 +94,7 @@ Key business questions answered:
 
 -Category contributing most to total inventory weight
 
-Key Insights
+5.Key Insights
 
 -453 products were out of stock, representing potential lost revenue opportunities.
 
@@ -106,7 +106,7 @@ Key Insights
 
 -Revenue estimation identifies high-priority categories for stock optimization.
 
-Business Impact
+6.Business Impact
 
 This project demonstrates how SQL can be used to:
 
@@ -120,7 +120,7 @@ This project demonstrates how SQL can be used to:
 
 -Improve retail stock and warehouse planning
 
-Outcome
+7.Outcome
 
 -Delivered a complete SQL-based retail inventory analytics solution.
 
@@ -128,6 +128,4 @@ Outcome
 
 Author
 
-Ishant Behwal
-Author
 Ishant Behwal
